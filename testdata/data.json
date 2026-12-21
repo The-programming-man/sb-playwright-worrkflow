@@ -1,0 +1,5 @@
+{
+    "testUrl" : "https://app-staging.salesbot.io/accounts/login",
+    "loginEmail":"medicarecompany@yopmail.com",
+    "loginPassword":"Admin@1234"
+}
